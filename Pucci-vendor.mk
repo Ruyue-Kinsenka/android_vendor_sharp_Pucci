@@ -162,6 +162,10 @@ PRODUCT_COPY_FILES += \
     vendor/sharp/Pucci/proprietary/odm/bin/shdiag_hwc_QE72:$(TARGET_COPY_OUT_ODM)/bin/shdiag_hwc_QE72 \
     vendor/sharp/Pucci/proprietary/odm/bin/shdisp_dbg:$(TARGET_COPY_OUT_ODM)/bin/shdisp_dbg \
     vendor/sharp/Pucci/proprietary/odm/bin/shdisp_process:$(TARGET_COPY_OUT_ODM)/bin/shdisp_process \
+    vendor/sharp/Pucci/proprietary/odm/bin/shpa_process:$(TARGET_COPY_OUT_ODM)/bin/shpa_process \
+    vendor/sharp/Pucci/proprietary/odm/etc/shpa/shpa.xml:$(TARGET_COPY_OUT_ODM)/etc/shpa/shpa.xml \
+    vendor/sharp/Pucci/proprietary/vendor/lib/libshpa.so:$(TARGET_COPY_OUT_VENDOR)/lib/libshpa.so \
+    vendor/sharp/Pucci/proprietary/vendor/lib64/libshpa.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libshpa.so \
     vendor/sharp/Pucci/proprietary/odm/bin/shramdump_set:$(TARGET_COPY_OUT_ODM)/bin/shramdump_set \
     vendor/sharp/Pucci/proprietary/odm/bin/shrmts_usr:$(TARGET_COPY_OUT_ODM)/bin/shrmts_usr \
     vendor/sharp/Pucci/proprietary/odm/bin/tps_update:$(TARGET_COPY_OUT_ODM)/bin/tps_update \
