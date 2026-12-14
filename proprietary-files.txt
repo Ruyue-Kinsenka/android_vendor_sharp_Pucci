@@ -832,7 +832,6 @@ vendor/lib/libstagefright_soft_qtiflacdec.so
 vendor/lib/libstagefrightdolby.so
 vendor/lib/libswvdec.so
 vendor/lib/libvppclient.so
-vendor/lib/libvpphcp.so
 vendor/lib/libvpphvx.so
 vendor/lib/libvpplibrary.so
 vendor/lib/libwfdcommonutils_proprietary.so
@@ -851,7 +850,6 @@ vendor/lib64/libOmxEvrcDec.so
 vendor/lib64/libOmxG711Dec.so
 vendor/lib64/libOmxQcelp13Dec.so
 vendor/lib64/libOmxSwVdec.so
-vendor/lib64/libOmxVpp.so
 vendor/lib64/libOmxWmaDec.so
 vendor/lib64/libdisplayconfig.so
 vendor/lib64/libmmosal_proprietary.so
@@ -862,7 +860,6 @@ vendor/lib64/libstagefright_soft_qtiflacdec.so
 vendor/lib64/libstagefrightdolby.so
 vendor/lib64/libswvdec.so
 vendor/lib64/libvppclient.so
-vendor/lib64/libvpphcp.so
 vendor/lib64/libvpphvx.so
 vendor/lib64/libvpplibrary.so
 vendor/lib64/vendor.qti.hardware.vpp@1.1.so
@@ -1950,7 +1947,6 @@ vendor/lib/libsynergy_loc_api.so
 vendor/lib/libsysmon_cdsp_skel.so
 vendor/lib/libtzdrmgenprov.so
 vendor/lib/libvideoutils.so
-vendor/lib/libvpptestutils.so
 vendor/lib/libwigig_flashaccess.so
 vendor/lib/libwigig_ftm_flows.so
 vendor/lib/libwigig_pciaccess.so
@@ -2076,7 +2072,6 @@ vendor/lib64/libswregistrationalgo.so
 vendor/lib64/libsynergy_loc_api.so
 vendor/lib64/libsysmon_cdsp_skel.so
 vendor/lib64/libtzdrmgenprov.so
-vendor/lib64/libvpptestutils.so
 vendor/lib64/libwigig_flashaccess.so
 vendor/lib64/libwigig_ftm_flows.so
 vendor/lib64/libwigig_pciaccess.so
@@ -2100,3 +2095,4 @@ vendor/lib/vendor.qti.memory.pasrmanager@1.1.so
 vendor/lib64/libperfioctl.so
 vendor/lib64/vendor.qti.memory.pasrmanager@1.0.so
 vendor/lib64/vendor.qti.memory.pasrmanager@1.1.so
+vendor/lib/libmmosal.so
