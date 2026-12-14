@@ -658,8 +658,6 @@ vendor/firmware/widevine.b07
 vendor/firmware/widevine.mdt
 
 # Dumpstate
-vendor/bin/hw/android.hardware.dumpstate@1.0-service.pucci
-vendor/etc/init/android.hardware.dumpstate@1.0-service.pucci.rc
 
 # Fingerprint
 vendor/lib64/com.fingerprints.extension@1.0.so
@@ -787,8 +785,6 @@ vendor/lib64/libkeymasterutils.so
 vendor/lib64/libqtikeymaster4.so
 
 # Light
-vendor/lib/hw/lights.shhallight.so
-vendor/lib64/hw/lights.shhallight.so
 
 # Local time
 
