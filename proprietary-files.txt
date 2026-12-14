@@ -513,11 +513,8 @@ vendor/lib/egl/eglSubDriverAndroid.so
 vendor/lib/egl/libEGL_adreno.so
 vendor/lib/egl/libGLESv1_CM_adreno.so
 vendor/lib/egl/libGLESv2_adreno.so
-vendor/lib/egl/libQTapGLES.so
 vendor/lib/egl/libq3dtools_adreno.so
 vendor/lib/egl/libq3dtools_esx.so
-vendor/lib/hw/vulkan.sdm845.so
-vendor/lib/libEGL_adreno.so
 vendor/lib/libSdemDebug.so
 vendor/lib/libadreno_utils.so
 vendor/lib/libdisplayqos.so
@@ -540,11 +537,8 @@ vendor/lib64/egl/eglSubDriverAndroid.so
 vendor/lib64/egl/libEGL_adreno.so
 vendor/lib64/egl/libGLESv1_CM_adreno.so
 vendor/lib64/egl/libGLESv2_adreno.so
-vendor/lib64/egl/libQTapGLES.so
 vendor/lib64/egl/libq3dtools_adreno.so
 vendor/lib64/egl/libq3dtools_esx.so
-vendor/lib64/hw/vulkan.sdm845.so
-vendor/lib64/libEGL_adreno.so
 vendor/lib64/libSdemDebug.so
 vendor/lib64/libadreno_utils.so
 vendor/lib64/libdisplayqos.so
@@ -1213,13 +1207,7 @@ vendor/lib64/vendor.qti.imsrtpservice@2.1.so
 
 # RenderScript
 vendor/lib/libCB.so
-vendor/lib/libRSDriver_adreno.so
-vendor/lib/librs_adreno.so
-vendor/lib/librs_adreno_sha1.so
 vendor/lib64/libCB.so
-vendor/lib64/libRSDriver_adreno.so
-vendor/lib64/librs_adreno.so
-vendor/lib64/librs_adreno_sha1.so
 
 # Secure element (power manager)
 vendor/bin/hw/vendor.qti.esepowermanager@1.0-service
@@ -1921,7 +1909,6 @@ vendor/lib/libnetmgr_nr_fusion.so
 vendor/lib/libnetmgr_rmnet_ext.so
 vendor/lib/liboemaids_vendor.so
 vendor/lib/libpvr.so
-vendor/lib/libq3dtools_adreno.so
 vendor/lib/libqcbor.so
 vendor/lib/libqcci_legacy.so
 vendor/lib/libqdma.so
@@ -2051,7 +2038,6 @@ vendor/lib64/libnetmgr_nr_fusion.so
 vendor/lib64/libnetmgr_rmnet_ext.so
 vendor/lib64/liboemaids_vendor.so
 vendor/lib64/libpvr.so
-vendor/lib64/libq3dtools_adreno.so
 vendor/lib64/libqcbor.so
 vendor/lib64/libqcci_legacy.so
 vendor/lib64/libqdma.so
@@ -2106,3 +2092,5 @@ vendor/lib64/vendor.sharp.hardware.selfcheck@1.0.so
 vendor/lib64/vendor.sharp.hardware.shdisp@1.0.so
 vendor/lib64/vendor.sharp.hardware.shlight@1.1.so
 vendor/lib64/vendor.sharp.hardware.shsleeplog@1.0.so
+vendor/lib/hw/vulkan.adreno.so
+vendor/lib64/hw/vulkan.adreno.so
